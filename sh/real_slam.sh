@@ -4,4 +4,4 @@ world:=YOUR_WORLD_NAME \
 mode:=mapping  \
 lio:=fastlio \
 lio_rviz:=False \
-nav_rviz:=True
+nav_rviz:=False

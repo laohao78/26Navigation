@@ -68,7 +68,7 @@ def generate_launch_description():
     xfer_format   = 4    # 0-PointCloud2Msg(PointXYZRTL), 1-LivoxCustomMsg, 2-PclPxyziMsg, 3-LivoxImuMsg, 4-AllMsg
     multi_topic   = 0    # 0-All LiDARs share the same topic, 1-One LiDAR one topic
     data_src      = 0    # 0-lidar, others-Invalid data src
-    publish_freq  = 10.0 # freqency of publish, 5.0, 10.0, 20.0, 50.0, etc.
+    publish_freq  = 15.0 #thth0325 freqency of publish, 5.0, 10.0, 20.0, 50.0, etc.
     output_type   = 0
     frame_id      = 'livox_frame'
     lvx_file_path = '/home/livox/livox_test.lvx'
@@ -176,7 +176,7 @@ def generate_launch_description():
                     ('scan',  ['/scan'])],
         parameters=[{
             'target_frame': 'livox_frame',
-            'transform_tolerance': 0.01,
+            'transform_tolerance': 0.5,  #thth0325
             'min_height': -1.0,
             'max_height': 0.1,
             'angle_min': -3.14159,  # -M_PI/2

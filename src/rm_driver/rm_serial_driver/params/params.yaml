@@ -2,6 +2,6 @@ rm_serial_driver:
   ros__parameters:
     port: "/dev/ttyACM0"
     baudrate: 115200
-    vx_limit: 1.0
-    vy_limit: 1.0
-    wz_limit: 6.0
+    vx_limit: 0.5
+    vy_limit: 0.5
+    wz_limit: 5.0

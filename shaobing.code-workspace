@@ -4,7 +4,10 @@
 			"path": "."
 		},
 		{
-			"path": "../26Decision"
+			"path": "../26AutoAim"
+		},
+		{
+			"path": "../RM-Decision"
 		}
 	],
 	"settings": {
