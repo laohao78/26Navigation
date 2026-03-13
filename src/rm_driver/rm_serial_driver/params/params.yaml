@@ -1,0 +1,5 @@
+rm_serial_driver:
+  ros__parameters:
+    vx_limit: 0.5
+    vy_limit: 0.5
+    wz_limit: 0.0

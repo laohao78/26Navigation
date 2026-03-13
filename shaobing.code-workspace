@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../rm_behavior_tree"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"*.v": "verilog",
+			"cstddef": "cpp",
+			"iostream": "cpp"
+		}
+	}
+}
