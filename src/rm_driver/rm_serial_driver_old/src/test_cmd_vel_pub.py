@@ -13,7 +13,7 @@ class CmdVelTestPublisher(Node):
 
     def timer_callback(self):
         msg = Twist()
-        msg.linear.x = 1.0   # vx
+        msg.linear.x = 0.0   # vx
         msg.linear.y = 0.0   # vy
         msg.angular.z = 0.0  # wz
         self.publisher_.publish(msg)

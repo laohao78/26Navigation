@@ -10,13 +10,13 @@ public:
     RMSerialDriver()
         : Node("rm_serial_driver")
     {
-
+        
         // ...existing code...
         vx_limit_ = this->declare_parameter("vx_limit", 1.0);
         vy_limit_ = this->declare_parameter("vy_limit", 1.0);
         wz_limit_ = this->declare_parameter("wz_limit", 1.0);
         // ...existing code...
-
+        
         // 初始化串口驱动，例如设备为 /dev/ttyACM0，波特率 115200
         driver_ = std::make_shared<Driver>("/dev/ttyACM0", BaudRate::BAUD_115200);
 
@@ -45,7 +45,7 @@ public:
     {
         if (driver_)
         {
-            driver_->close();
+            driver_->close();            
         }
     }
 
@@ -67,7 +67,7 @@ private:
 
         if (driver_)
         {
-            driver_->send_nav_data(vx, vy, wz); // 使用限幅后的值
+            driver_->nav_data(vx, vy, wz); // 使用限幅后的值
         }
         else
         {
