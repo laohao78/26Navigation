@@ -147,11 +147,14 @@ public:
         //else if(wz<-0.3) wz=-0.3;
         //下位机0.0021
 
-        //std::cout << "[Driver] Send cmd_vel_chassis: vx=" << vx << " m/s, vy=" << vy << " m/s, wz=" << wz << " rad/s" << std::endl;
+        std::cout << "\033[32m[Driver] Send cmd_vel_chassis: vx=" << vx 
+          << " m/s, vy=" << vy 
+          << " m/s, wz=" << wz 
+          << " rad/s\033[0m" << std::endl;
 
         Bint32_Union vy_union, vx_union, wz_union, yaw_Union, pitch_Union, Depth_Union;
         vx_union.Float = vx;
-        vy_union.Float = -vy;//thth
+        vy_union.Float = vy;//thth
         wz_union.Float = wz;
 
         yaw_Union.Float = yaw;
@@ -301,7 +304,8 @@ public:
         pitch = pitch_Union.Float;
         depth = Depth_Union.Float;
 
-        game_progress = game_progress_temp;
+        // game_progress = game_progress_temp;
+        game_progress = 4;
         stage_remain_time = stage_remain_time_union.UInt16;
         ally_7_robot_hp = ally_7_robot_hp_union.UInt16;
 

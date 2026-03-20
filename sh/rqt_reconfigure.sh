@@ -1,1 +1,2 @@
-rqt_reconfigure
+source ./install/setup.bash
+rqt

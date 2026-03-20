@@ -91,11 +91,11 @@ bt_navigator:
 controller_server:
   ros__parameters:
     use_sim_time: False
-    controller_frequency: 10.0   # thth 控制器频率
+    controller_frequency: 20.0   # thth 控制器频率
     min_x_velocity_threshold: 0.001
-    min_y_velocity_threshold: 0.05  # thth必改：0.05（降低横移速度阈值，适配小型机器人）
+    min_y_velocity_threshold: 0.001  # thth必改：0.05（降低横移速度阈值，适配小型机器人）
     min_theta_velocity_threshold: 0.001
-    failure_tolerance: 0.3
+    failure_tolerance: 1.0 #wwt
     progress_checker_plugin: "progress_checker"
     goal_checker_plugins: ["general_goal_checker"] # "precise_goal_checker"
     controller_plugins: ["FollowPath"]
@@ -116,12 +116,12 @@ controller_server:
       # Trajectory
       #*******************************************************************************
       teb_autosize: 1.0                             #是否自动调整轨迹大小。根据时间分辨率自动调整轨迹大小
-      dt_ref: 1.0      #thth        #轨迹的期望时间分辨率（应该与底层控制速率的数量级相符）
-      dt_hysteresis: 0.06                           #自动调整大小的滞后（根据当前时间分辨率 dt）：通常为 dt_ref 的 10%
+      dt_ref: 0.3      #thth        #轨迹的期望时间分辨率（应该与底层控制速率的数量级相符）
+      dt_hysteresis: 0.05                           #自动调整大小的滞后（根据当前时间分辨率 dt）：通常为 dt_ref 的 10%
       max_samples: 150      #thth  #最大样本数量；警告：如果太小，离散化/分辨率可能不足以用于给定的机器人模型，或者避障不再有效。
       global_plan_overwrite_orientation: False      #覆盖全局规划器提供的局部子目标的方向
       allow_init_with_backwards_motion: True        #如果为真，基础轨迹可能会以后退运动初始化，以防目标在本地代价地图中位于起点之后（仅当机器人配备后部传感器时推荐）
-      max_global_plan_lookahead_dist: 1.5  #thth 从2.0→1.5，缩短前瞻距离，拐弯更“贴线”    #指定用于优化考虑的全局规划子集的最大长度（累积欧氏距离）[如果 <=0：禁用；长度也受到本地代价地图大小的限制！
+      max_global_plan_lookahead_dist: 4.0  #thth 从2.0→1.5，缩短前瞻距离，拐弯更“贴线”    #指定用于优化考虑的全局规划子集的最大长度（累积欧氏距离）[如果 <=0：禁用；长度也受到本地代价地图大小的限制！
       force_reinit_new_goal_dist: 1.0               #如果之前的目标更新距离超过此值，则强制规划器重新初始化轨迹
       force_reinit_new_goal_angular: 0.78           #如果之前的目标更新的角度超过此弧度值，则强制规划器重新初始化轨迹
       feasibility_check_no_poses: 0                 #在预测路径上，每个采样间隔需要检查可行性的姿态数目
@@ -139,14 +139,14 @@ controller_server:
       #*******************************************************************************
       # Robot
       #*******************************************************************************
-      max_vel_x: 1.0     #thth        #最大平移速度
-      max_vel_x_backwards: 1.0         #最大后退速度
+      max_vel_x: 5.0     #thth        #最大平移速度
+      max_vel_x_backwards: 1.5         #最大后退速度
       max_vel_theta: 1.5     #thth         #最大转向角速度
-      acc_lim_x: 1.5       #thth            #最大平移加速度
+      acc_lim_x: 3.0       #thth            #最大平移加速度
       acc_lim_theta: 1.0    #thth                #最大角加速度
       is_footprint_dynamic: False           #如果为真，在检查轨迹可行性之前更新足迹
       use_proportional_saturation: False    #如果为true，则按比例减少所有扭曲分量（线性x和y以及角度z）（如果任何扭曲分量超过其相应的界限），而不是单独饱和每个扭曲分量
-      transform_tolerance: 1.0              #在TF树中查询转换时的容差（秒）
+      transform_tolerance: 0.4              #在TF树中查询转换时的容差（秒）
 
       #*******************************************************************************
       # Robot/Carlike 此部分参数仅适用于类似汽车的机器人（如差速驱动机器人）
@@ -158,8 +158,8 @@ controller_server:
       #*******************************************************************************
       # Robot/Omni 此部分参数仅适用于全方位移动机器人
       #*******************************************************************************
-      max_vel_y: 1.0   # thth       #最大横移速度
-      acc_lim_y: 1.5   # thth        #最大横移加速度
+      max_vel_y: 5.0   # thth       #最大横移速度
+      acc_lim_y: 3.0   # thth        #最大横移加速度
 
       #*******************************************************************************
       # GoalTolerance 目标容差
@@ -169,8 +169,8 @@ controller_server:
       #*******************************************************************************
       # Obstacles 障碍物
       #*******************************************************************************
-      min_obstacle_dist: 0.30   # thth 允许更近距离
-      inflation_dist: 0.40      # thth 缓冲区更小
+      min_obstacle_dist: 0.45   # thth 允许更近距离 wwt
+      inflation_dist: 0.60      # thth 缓冲区更小 wwt
       dynamic_obstacle_inflation_dist: 0.4   #thth具有非零惩罚成本的动态障碍物预测位置周围的缓冲区（应大于min_obstacle_dist才能生效)
       include_dynamic_obstacles: True             #预测动态障碍物周围的缓冲区，用于增加安全裕度。此缓冲区内具有非零的惩罚代价
       include_costmap_obstacles: True             #是否直接考虑代价地图中的障碍物 (如果没有单独的聚类和检测功能，则需要此选项)
@@ -186,8 +186,8 @@ controller_server:
       # Obstacle - Velocity ratio parameters 该组包含用于根据障碍物 proximity 动态调整机器人速度的设置。
       #*******************************************************************************
       obstacle_proximity_ratio_max_vel: 1.0     #由于接近静态障碍物而降低速度时用作上限的比率。
-      obstacle_proximity_lower_bound: 0.0       #需要降低速度的静态障碍物距离 (米)
-      obstacle_proximity_upper_bound: 0.5       #应该保持较高速度的静态障碍物距离 (米)
+      obstacle_proximity_lower_bound: 0.5       #需要降低速度的静态障碍物距离 (米)
+      obstacle_proximity_upper_bound: 1.0       #应该保持较高速度的静态障碍物距离 (米)
 
       #*******************************************************************************
       # Optimization 优化
@@ -256,14 +256,14 @@ controller_server:
 local_costmap:
   local_costmap:
     ros__parameters:
-      update_frequency: 20.0
-      publish_frequency: 10.0
+      update_frequency: 12.0
+      publish_frequency: 8.0
       global_frame: map
       robot_base_frame: base_link
       use_sim_time: False
       rolling_window: true
-      width: 5
-      height: 5
+      width: 6
+      height: 6
       resolution: 0.05   #thth 局部代价地图分辨率
       robot_radius: 0.4 #thth 机器人半径
       plugins: ["obstacle_layer", "inflation_layer"]
@@ -273,8 +273,8 @@ local_costmap:
         observation_sources: scan
         scan:
           topic: /scan
-          raytrace_max_range: 4.0  #thth 射线追踪最大范围
-          obstacle_max_range: 4.0 #thth 障碍物最大范围
+          raytrace_max_range: 6.0  #thth 射线追踪最大范围
+          obstacle_max_range: 6.0 #thth 障碍物最大范围
           obstacle_min_range: 0.1
           max_obstacle_height: 2.0
           clearing: true
@@ -284,7 +284,7 @@ local_costmap:
       inflation_layer:
         plugin: "nav2_costmap_2d::InflationLayer"
         cost_scaling_factor: 2.0       #thth 代价缩放因子
-        inflation_radius: 0.5         #thth 膨胀半径
+        inflation_radius: 0.8         #thth 膨胀半径
       always_send_full_costmap: false #thth 从true→false，只发送更新区域，避免代价地图全量刷新导致的“瞬时蓝色区”
 
 
@@ -312,7 +312,7 @@ global_costmap:
         update_footprint_enabled: true
         combination_method:       1                                 # 1=max, 0=override
         origin_z:                 0.0                               # 单位为米
-        publish_voxel_map:        true                              # default false, 是否发布体素地图
+        publish_voxel_map:        false                              # default false, 是否发布体素地图wwt!!!
         transform_tolerance:      1.0                               # 单位为秒
         mapping_mode:             false                             # default off, saves map not for navigation
         map_save_duration:        60.0                              # default 60s, how often to autosave
@@ -329,7 +329,7 @@ global_costmap:
           observation_persistence: 0.0                              # default 0, use all measurements taken during now-value, 0=latest
           inf_is_valid: false                                       # default false, for laser scans
           filter: "voxel"                                           # default passthrough, apply "voxel", "passthrough", or no filter to sensor data, recommend on
-          voxel_min_points: 0                                       # default 0, minimum points per voxel for voxel filter
+          voxel_min_points: 3                                       # wwt default 0, minimum points per voxel for voxel filter
           clear_after_reading: true                                 # default false, clear the buffer after the layer gets readings from it
         livox_clear:
           enabled: true                                             # default true, can be toggled on/off with associated service call
@@ -402,11 +402,11 @@ velocity_smoother:
     smoothing_frequency: 20.0
     scale_velocities: False
     feedback: "OPEN_LOOP"
-    max_velocity: [1.0, 1.0, 1.5]  #thth 最大速度
-    min_velocity: [-1.0, -1.0, -1.5] #thth 最小速度
+    max_velocity: [5.0, 5.0, 1.5]  #thth 最大速度
+    min_velocity: [-5.0, -5.0, -1.5] #thth 最小速度
     deadband_velocity: [0.0, 0.0, 0.0]
     velocity_timeout: 1.0
-    max_accel: [1.5, 1.5, 1.0]   #thth 最大加速度
-    max_decel: [-1.5, -1.5, -1.0] #thth 最大减速度
+    max_decel: [-3.0, -3.0, -1.5]   # smoother同步
+    max_accel: [3.0, 3.0, 1.5]
     odom_topic: "Odometry"
     odom_duration: 0.1

@@ -4,4 +4,4 @@ rm_serial_driver:
     baudrate: 115200
     vx_limit: 1.0
     vy_limit: 1.0
-    wz_limit: 0.0
+    wz_limit: 6.0
