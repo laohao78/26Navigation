@@ -318,7 +318,7 @@ public:
             robot_id=1;
         }
         game_progress       = (packed >> 4) & 0x0F;
-        game_progress       = 4 ;
+        //game_progress       = 4 ;
         hp_deduction_reason = packed & 0x0F;
 
         return 0;

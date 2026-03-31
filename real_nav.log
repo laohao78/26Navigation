@@ -1,0 +1,2084 @@
+[INFO] [launch]: All log files can be found below /home/jetson/.ros/log/2026-03-30-20-18-41-309454-ubuntu-8640
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [8683]
+[INFO] [livox_ros_driver2_node-2]: process started with pid [8685]
+[INFO] [complementary_filter_node-3]: process started with pid [8687]
+[INFO] [ground_segmentation_node-4]: process started with pid [8689]
+[INFO] [pointcloud_to_laserscan_node-5]: process started with pid [8691]
+[INFO] [static_transform_publisher-6]: process started with pid [8693]
+[INFO] [fastlio_mapping-7]: process started with pid [8695]
+[INFO] [localization_slam_toolbox_node-8]: process started with pid [8697]
+[INFO] [component_container_mt-9]: process started with pid [8705]
+[static_transform_publisher-6] [INFO] [1774873122.893199046] [static_transform_publisher_WRCeoTedRJ5Bk8P5]: Spinning until stopped - publishing transform
+[static_transform_publisher-6] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-6] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-6] from 'odom' to 'lidar_odom'
+[complementary_filter_node-3] [INFO] [1774873122.919543467] [complementary_filter_gain_node]: Starting ComplementaryFilterROS
+[livox_ros_driver2_node-2] [INFO] [1774873122.919999143] [livox_lidar_publisher]: Livox Ros Driver2 Version: 1.0.0
+[livox_ros_driver2_node-2] [INFO] [1774873122.921150119] [livox_lidar_publisher]: Data Source is raw lidar.
+[livox_ros_driver2_node-2] [INFO] [1774873122.921215591] [livox_lidar_publisher]: Config file : /home/jetson/Desktop/shaobing/26Navigation/src/rm_nav_bringup/launch/../config/reality/MID360_config.json
+[livox_ros_driver2_node-2] LdsLidar *GetInstance
+[livox_ros_driver2_node-2] config lidar type: 8
+[livox_ros_driver2_node-2] successfully parse base config, counts: 1
+[livox_ros_driver2_node-2] [INFO] [1774873122.935373724] [livox_lidar_publisher]: Init lds lidar success!
+[robot_state_publisher-1] [WARN] [1774873122.975592581] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-1] [INFO] [1774873122.975794496] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-1] [INFO] [1774873122.975939671] [robot_state_publisher]: got segment livox_frame
+[robot_state_publisher-1] [INFO] [1774873122.975956686] [robot_state_publisher]: got segment wheel_1
+[robot_state_publisher-1] [INFO] [1774873122.975966218] [robot_state_publisher]: got segment wheel_2
+[robot_state_publisher-1] [INFO] [1774873122.975974278] [robot_state_publisher]: got segment wheel_3
+[robot_state_publisher-1] [INFO] [1774873122.975981762] [robot_state_publisher]: got segment wheel_4
+[localization_slam_toolbox_node-8] [INFO] [1774873123.000193298] [slam_toolbox]: Node using stack size 40000000
+[component_container_mt-9] [INFO] [1774873123.060608259] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[pointcloud_to_laserscan_node-5] [INFO] [1774873123.075414357] [pointcloud_to_laserscan]: Got a subscriber to laserscan, starting pointcloud subscriber
+[component_container_mt-9] [INFO] [1774873123.085978768] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[component_container_mt-9] [INFO] [1774873123.086112877] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[fastlio_mapping-7] [INFO] [1774873123.153775860] [laser_mapping]: p_pre->lidar_type 1
+[fastlio_mapping-7] Multi thread started 
+[fastlio_mapping-7] ~~~~/home/jetson/Desktop/shaobing/26Navigation/src/rm_localization/FAST_LIO/ file opened
+[fastlio_mapping-7] [INFO] [1774873123.189463064] [laser_mapping]: Node init finished.
+[localization_slam_toolbox_node-8] [INFO] [1774873123.201975972] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[localization_slam_toolbox_node-8] [INFO] [1774873123.202768920] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[component_container_mt-9] [INFO] [1774873123.305791878] [controller_server]: 
+[component_container_mt-9] 	controller_server lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[localization_slam_toolbox_node-8] WARNING: Logging before InitGoogleLogging() is written to STDERR
+[localization_slam_toolbox_node-8] W0330 20:18:43.333396  8697 preprocessor.cc:62] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 8.  Bounding to maximum number available.
+[component_container_mt-9] [INFO] [1774873123.335360447] [controller_server]: Creating controller server
+[ground_segmentation_node-4] [INFO] [1774873123.361067874] [ground_segmentation]: Segmentation node initialized
+[component_container_mt-9] [INFO] [1774873123.393650551] [local_costmap.local_costmap]: 
+[component_container_mt-9] 	local_costmap lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1774873123.400815990] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+[component_container_mt-9] [INFO] [1774873123.415291053] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[component_container_mt-9] [INFO] [1774873123.422238906] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[component_container_mt-9] [INFO] [1774873123.424185132] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[component_container_mt-9] [INFO] [1774873123.493074894] [smoother_server]: 
+[component_container_mt-9] 	smoother_server lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1774873123.497787001] [smoother_server]: Creating smoother server
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+[component_container_mt-9] [INFO] [1774873123.505727924] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[component_container_mt-9] [INFO] [1774873123.510001658] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[component_container_mt-9] [INFO] [1774873123.510109924] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[component_container_mt-9] [INFO] [1774873123.597280877] [planner_server]: 
+[component_container_mt-9] 	planner_server lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1774873123.602344488] [planner_server]: Creating
+[component_container_mt-9] [INFO] [1774873123.645149699] [global_costmap.global_costmap]: 
+[component_container_mt-9] 	global_costmap lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1774873123.647055305] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+[component_container_mt-9] [INFO] [1774873123.654951483] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[component_container_mt-9] [INFO] [1774873123.668426342] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[component_container_mt-9] [INFO] [1774873123.668533201] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[component_container_mt-9] [INFO] [1774873123.710932215] [behavior_server]: 
+[component_container_mt-9] 	behavior_server lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+[component_container_mt-9] [INFO] [1774873123.722975630] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[component_container_mt-9] [INFO] [1774873123.728692866] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[component_container_mt-9] [INFO] [1774873123.728768380] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[component_container_mt-9] [INFO] [1774873123.778412858] [bt_navigator]: 
+[component_container_mt-9] 	bt_navigator lifecycle node launched. 
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1774873123.778583588] [bt_navigator]: Creating
+[component_container_mt-9] [INFO] [1774873123.783877068] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[component_container_mt-9] [INFO] [1774873123.786520322] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[component_container_mt-9] [INFO] [1774873123.786632234] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[component_container_mt-9] [INFO] [1774873123.847859205] [waypoint_follower]: 
+[component_container_mt-9] 	waypoint_follower lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1774873123.850672230] [waypoint_follower]: Creating
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+[component_container_mt-9] [INFO] [1774873123.857673400] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[component_container_mt-9] [INFO] [1774873123.860415804] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[component_container_mt-9] [INFO] [1774873123.860493685] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+[component_container_mt-9] [INFO] [1774873123.907245401] [velocity_smoother]: 
+[component_container_mt-9] 	velocity_smoother lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1774873123.913438367] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[component_container_mt-9] [INFO] [1774873123.918810432] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_mt-9] [INFO] [1774873123.918925254] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_mt-9] [INFO] [1774873123.968778651] [lifecycle_manager_navigation]: Creating
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_navigation' in container '/nav2_container'
+[component_container_mt-9] [INFO] [1774873123.985579462] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[component_container_mt-9] [INFO] [1774873124.047830369] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[component_container_mt-9] [INFO] [1774873124.047966845] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[component_container_mt-9] [INFO] [1774873124.048786019] [controller_server]: Configuring controller interface
+[component_container_mt-9] [INFO] [1774873124.049241376] [controller_server]: getting goal checker plugins..
+[component_container_mt-9] [INFO] [1774873124.049481799] [controller_server]: Controller frequency set to 20.0000Hz
+[component_container_mt-9] [INFO] [1774873124.049582261] [local_costmap.local_costmap]: Configuring
+[component_container_mt-9] [INFO] [1774873124.064692782] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[component_container_mt-9] [INFO] [1774873124.078143749] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[component_container_mt-9] [INFO] [1774873124.089430199] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[component_container_mt-9] [INFO] [1774873124.089536226] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[component_container_mt-9] [INFO] [1774873124.091548308] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[component_container_mt-9] [INFO] [1774873124.116344287] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[component_container_mt-9] [INFO] [1774873124.118528922] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[component_container_mt-9] [INFO] [1774873124.119073706] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[component_container_mt-9] [INFO] [1774873124.140072801] [controller_server]: Created controller : FollowPath of type teb_local_planner::TebLocalPlannerROS
+[component_container_mt-9] [WARN] [1774873124.140574566] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[component_container_mt-9] [INFO] [1774873124.186174155] [TEBLocalPlanner]: No robot footprint model specified for trajectory optimization. Using point-shaped model.
+[component_container_mt-9] [INFO] [1774873124.187016198] [controller_server]: Parallel planning in distinctive topologies disabled.
+[component_container_mt-9] [INFO] [1774873124.188011444] [controller_server]: No costmap conversion plugin specified. All occupied costmap cells are treaten as point obstacles.
+[component_container_mt-9] [INFO] [1774873124.205859060] [controller_server]: Controller Server has FollowPath  controllers available.
+[component_container_mt-9] [INFO] [1774873124.222393732] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[component_container_mt-9] [INFO] [1774873124.222831497] [smoother_server]: Configuring smoother server
+[component_container_mt-9] [INFO] [1774873124.242410023] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[component_container_mt-9] [INFO] [1774873124.245346378] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[component_container_mt-9] [INFO] [1774873124.263710088] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[component_container_mt-9] [INFO] [1774873124.264086603] [planner_server]: Configuring
+[component_container_mt-9] [INFO] [1774873124.264178781] [global_costmap.global_costmap]: Configuring
+[component_container_mt-9] [INFO] [1774873124.276280503] [global_costmap.global_costmap]: Using plugin "static_layer"
+[component_container_mt-9] [INFO] [1774873124.280630871] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[component_container_mt-9] [INFO] [1774873124.282739704] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[component_container_mt-9] [INFO] [1774873124.282813875] [global_costmap.global_costmap]: Using plugin "stvl_layer"
+[component_container_mt-9] [INFO] [1774873124.350541210] [global_costmap.global_costmap]: stvl_layer being initialized as SpatioTemporalVoxelLayer!
+[component_container_mt-9] [INFO] [1774873124.350661310] [global_costmap.global_costmap]: stvl_layer's global frame is map.
+[component_container_mt-9] [INFO] [1774873124.355709985] [global_costmap.global_costmap]: stvl_layer loaded parameters from parameter server.
+[component_container_mt-9] [INFO] [1774873124.368622277] [global_costmap.global_costmap]: stvl_layer created underlying voxel grid.
+[component_container_mt-9] [INFO] [1774873124.376696926] [global_costmap.global_costmap]: Voxel filter activated.
+[component_container_mt-9] [INFO] [1774873124.393260576] [global_costmap.global_costmap]: Passthough filter activated.
+[component_container_mt-9] [INFO] [1774873124.399361300] [global_costmap.global_costmap]: stvl_layer initialization complete!
+[component_container_mt-9] [INFO] [1774873124.399592480] [global_costmap.global_costmap]: Initialized plugin "stvl_layer"
+[component_container_mt-9] [INFO] [1774873124.399627183] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[component_container_mt-9] [INFO] [1774873124.401696292] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[component_container_mt-9] [INFO] [1774873124.415980410] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 198 X 174 at 0.050000 m/pix
+[component_container_mt-9] [INFO] [1774873124.417635678] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[component_container_mt-9] [INFO] [1774873124.417722099] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[component_container_mt-9] [INFO] [1774873124.418918333] [planner_server]: Planner Server has GridBased  planners available.
+[component_container_mt-9] [INFO] [1774873124.439940041] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[component_container_mt-9] [INFO] [1774873124.440491445] [behavior_server]: Configuring
+[component_container_mt-9] [INFO] [1774873124.453044941] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[component_container_mt-9] [INFO] [1774873124.456049326] [behavior_server]: Configuring spin
+[component_container_mt-9] [INFO] [1774873124.471009010] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[component_container_mt-9] [INFO] [1774873124.473818613] [behavior_server]: Configuring backup
+[component_container_mt-9] [INFO] [1774873124.487214472] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[component_container_mt-9] [INFO] [1774873124.490058745] [behavior_server]: Configuring drive_on_heading
+[component_container_mt-9] [INFO] [1774873124.501202770] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[component_container_mt-9] [INFO] [1774873124.503818997] [behavior_server]: Configuring wait
+[component_container_mt-9] [INFO] [1774873124.514948310] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[component_container_mt-9] [INFO] [1774873124.515888959] [bt_navigator]: Configuring
+[component_container_mt-9] [INFO] [1774873124.719048736] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[component_container_mt-9] [INFO] [1774873124.719559617] [waypoint_follower]: Configuring
+[component_container_mt-9] [INFO] [1774873124.766088917] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[component_container_mt-9] [INFO] [1774873124.769081531] [waypoint_follower]: Waypoint pause duration is set to zero, disabling task executor plugin.
+[component_container_mt-9] [INFO] [1774873124.770075370] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[component_container_mt-9] [INFO] [1774873124.770568564] [velocity_smoother]: Configuring velocity smoother
+[component_container_mt-9] [INFO] [1774873124.789715369] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[component_container_mt-9] [INFO] [1774873124.790272083] [controller_server]: Activating
+[component_container_mt-9] [INFO] [1774873124.790458965] [local_costmap.local_costmap]: Activating
+[component_container_mt-9] [INFO] [1774873124.790530418] [local_costmap.local_costmap]: Checking transform
+[component_container_mt-9] [INFO] [1774873124.790592019] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[livox_ros_driver2_node-2] GetFreeIndex key:livox_lidar_1728227520.
+[livox_ros_driver2_node-2] extrinsic rpy 180 0 -90
+[livox_ros_driver2_node-2] Lidar[0] storage queue size: 16
+[livox_ros_driver2_node-2] set pcl data type, handle: 1728227520, data type: 1
+[livox_ros_driver2_node-2] set scan pattern, handle: 1728227520, scan pattern: 0
+[livox_ros_driver2_node-2] begin to change work mode to 'Normal', handle: 1728227520
+[livox_ros_driver2_node-2] successfully set data type, handle: 1728227520, set_bit: 2
+[livox_ros_driver2_node-2] successfully set pattern mode, handle: 1728227520, set_bit: 0
+[livox_ros_driver2_node-2] successfully set lidar attitude, ip: 192.168.2.103
+[livox_ros_driver2_node-2] successfully change work mode, handle: 1728227520
+[livox_ros_driver2_node-2] successfully enable Livox Lidar imu, ip: 192.168.2.103
+[component_container_mt-9] [INFO] [1774873125.290671902] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[component_container_mt-9] [INFO] [1774873125.790650236] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[livox_ros_driver2_node-2] [INFO] [1774873125.938845221] [livox_lidar_publisher]: livox/imu publish use imu format
+[livox_ros_driver2_node-2] [INFO] [1774873125.948853302] [livox_lidar_publisher]: livox/lidar publish use pointcloud2 and custom format
+[localization_slam_toolbox_node-8] [INFO] [1774873125.970319588] [slam_toolbox]: Message Filter dropping message: frame 'livox_frame' at time 1774873122.940 for reason 'discarding message because the queue is full'
+[fastlio_mapping-7] [WARN] [1774873125.975021972] [laser_mapping]: No point, skip this scan!
+[fastlio_mapping-7] 
+[fastlio_mapping-7] [WARN] [1774873125.984954411] [laser_mapping]: No point, skip this scan!
+[fastlio_mapping-7] 
+[fastlio_mapping-7] [WARN] [1774873125.994961693] [laser_mapping]: No point, skip this scan!
+[fastlio_mapping-7] 
+[fastlio_mapping-7] [WARN] [1774873126.004939485] [laser_mapping]: No point, skip this scan!
+[fastlio_mapping-7] 
+[fastlio_mapping-7] IMU Initial Done
+[fastlio_mapping-7] [WARN] [1774873126.015206573] [laser_mapping]: No point, skip this scan!
+[fastlio_mapping-7] 
+[fastlio_mapping-7] [INFO] [1774873126.027934030] [laser_mapping]: Initialize the map kdtree
+[localization_slam_toolbox_node-8] [WARN] [1774873126.148729219] [slam_toolbox]: minimum laser range setting (0.0 m) exceeds the capabilities of the used Lidar (0.4 m)
+[localization_slam_toolbox_node-8] [WARN] [1774873126.149241570] [slam_toolbox]: maximum laser range setting (20.0 m) exceeds the capabilities of the used Lidar (10.0 m)
+[component_container_mt-9] [INFO] [1774873126.290786602] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1774873126.274647 but the earliest data is at time 1774873126.507438, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] [INFO] [1774873126.790796152] [local_costmap.local_costmap]: start
+[component_container_mt-9] [INFO] [1774873126.892864613] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[component_container_mt-9] [INFO] [1774873127.014659109] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[component_container_mt-9] [INFO] [1774873127.014851429] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[component_container_mt-9] [INFO] [1774873127.015979600] [smoother_server]: Activating
+[component_container_mt-9] [INFO] [1774873127.016078623] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[component_container_mt-9] [INFO] [1774873127.121950556] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[component_container_mt-9] [INFO] [1774873127.122155830] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[component_container_mt-9] [INFO] [1774873127.123184147] [planner_server]: Activating
+[component_container_mt-9] [INFO] [1774873127.123318384] [global_costmap.global_costmap]: Activating
+[component_container_mt-9] [INFO] [1774873127.123366840] [global_costmap.global_costmap]: Checking transform
+[component_container_mt-9] [INFO] [1774873127.123679771] [global_costmap.global_costmap]: start
+[component_container_mt-9] [INFO] [1774873127.123737822] [global_costmap.global_costmap]: stvl_layer was activated.
+[component_container_mt-9] [INFO] [1774873127.337571396] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[component_container_mt-9] [INFO] [1774873127.347124281] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[component_container_mt-9] [INFO] [1774873127.470636382] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[component_container_mt-9] [INFO] [1774873127.470774713] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[component_container_mt-9] [INFO] [1774873127.471863416] [behavior_server]: Activating
+[component_container_mt-9] [INFO] [1774873127.471923962] [behavior_server]: Activating spin
+[component_container_mt-9] [INFO] [1774873127.471978655] [behavior_server]: Activating backup
+[component_container_mt-9] [INFO] [1774873127.472017451] [behavior_server]: Activating drive_on_heading
+[component_container_mt-9] [INFO] [1774873127.472049563] [behavior_server]: Activating wait
+[component_container_mt-9] [INFO] [1774873127.472086121] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[component_container_mt-9] [INFO] [1774873127.598006074] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[component_container_mt-9] [INFO] [1774873127.598144500] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[component_container_mt-9] [INFO] [1774873127.599216956] [bt_navigator]: Activating
+[component_container_mt-9] [INFO] [1774873127.848990854] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[component_container_mt-9] [INFO] [1774873127.960607338] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[component_container_mt-9] [INFO] [1774873127.960713525] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[component_container_mt-9] [INFO] [1774873127.961700935] [waypoint_follower]: Activating
+[component_container_mt-9] [INFO] [1774873127.961810960] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[component_container_mt-9] [INFO] [1774873128.072366055] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[component_container_mt-9] [INFO] [1774873128.072522841] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[component_container_mt-9] [INFO] [1774873128.073705833] [velocity_smoother]: Activating
+[component_container_mt-9] [INFO] [1774873128.073876915] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[component_container_mt-9] [INFO] [1774873128.195793207] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[component_container_mt-9] [INFO] [1774873128.195939277] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[component_container_mt-9] [INFO] [1774873128.195997904] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[component_container_mt-9] [INFO] [1774873128.523852039] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 280 X 174 at 0.050000 m/pix
+[component_container_mt-9] [INFO] [1774873163.523876872] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 280 X 174 at 0.050000 m/pix
+[localization_slam_toolbox_node-8] [INFO] [1774873174.310466929] [slam_toolbox]: LocalizePoseCallback: Localizing to: (0.00 -0.30), theta=1.54
+[component_container_mt-9] [INFO] [1774873178.523875747] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 198 X 174 at 0.050000 m/pix
+[component_container_mt-9] [INFO] [1774873217.501851204] [bt_navigator]: Begin navigating from current location (-0.04, -0.28) to (3.13, -2.66)
+[component_container_mt-9] [INFO] [1774873217.523614025] [controller_server]: Received a goal, begin computing control effort.
+[component_container_mt-9] [WARN] [1774873217.526886069] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[component_container_mt-9] [INFO] [1774873218.336243695] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 198 X 175 at 0.050000 m/pix
+[component_container_mt-9] [INFO] [1774873218.577164865] [controller_server]: Passing new path to controller.
+[component_container_mt-9] [WARN] [1774873219.253983251] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873220.048821416] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [WARN] [1774873221.204655699] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873221.437333200] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 4.3437 Hz
+[component_container_mt-9] [WARN] [1774873221.439382424] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [WARN] [1774873221.566197211] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873221.567058147] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [WARN] [1774873221.577133700] [controller_server]: TebLocalPlannerROS: trajectory is not feasible. Resetting planner...
+[component_container_mt-9] [INFO] [1774873221.589494677] [controller_server]: Passing new path to controller.
+[component_container_mt-9] [WARN] [1774873221.660052559] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873221.743915319] [controller_server]: TebLocalPlannerROS: trajectory is not feasible. Resetting planner...
+[component_container_mt-9] [WARN] [1774873221.793210823] [controller_server]: TebLocalPlannerROS: trajectory is not feasible. Resetting planner...
+[component_container_mt-9] [WARN] [1774873221.843117790] [controller_server]: TebLocalPlannerROS: trajectory is not feasible. Resetting planner...
+[component_container_mt-9] [WARN] [1774873221.893748675] [controller_server]: TebLocalPlannerROS: trajectory is not feasible. Resetting planner...
+[component_container_mt-9] [WARN] [1774873221.943961182] [controller_server]: TebLocalPlannerROS: trajectory is not feasible. Resetting planner...
+[component_container_mt-9] [WARN] [1774873221.993101948] [controller_server]: TebLocalPlannerROS: trajectory is not feasible. Resetting planner...
+[component_container_mt-9] [WARN] [1774873222.042201867] [controller_server]: TebLocalPlannerROS: trajectory is not feasible. Resetting planner...
+[component_container_mt-9] [WARN] [1774873222.091979046] [controller_server]: TebLocalPlannerROS: trajectory is not feasible. Resetting planner...
+[component_container_mt-9] [WARN] [1774873222.142854033] [controller_server]: TebLocalPlannerROS: trajectory is not feasible. Resetting planner...
+[component_container_mt-9] [WARN] [1774873222.452375918] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873222.461252890] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [ERROR] [1774873222.527227144] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[component_container_mt-9] [INFO] [1774873222.527644979] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[component_container_mt-9] [INFO] [1774873222.528485542] [bt_navigator]: Goal canceled
+[component_container_mt-9] [INFO] [1774873222.537040342] [bt_navigator]: Begin navigating from current location (0.26, -2.03) to (3.10, -1.57)
+[component_container_mt-9] [INFO] [1774873222.539458212] [controller_server]: Goal was canceled. Stopping the robot.
+[component_container_mt-9] [INFO] [1774873222.539567404] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[component_container_mt-9] [WARN] [1774873222.660688577] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [INFO] [1774873222.661781843] [controller_server]: Received a goal, begin computing control effort.
+[component_container_mt-9] [WARN] [1774873222.736575594] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873222.737714693] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [WARN] [1774873223.160215576] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873223.160406071] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [WARN] [1774873223.556271201] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873223.558181715] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [INFO] [1774873223.637203183] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 198 X 174 at 0.050000 m/pix
+[component_container_mt-9] [INFO] [1774873223.873654429] [local_costmap.local_costmap]: Message Filter dropping message: frame 'livox_frame' at time 1774873223.474 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[component_container_mt-9] [WARN] [1774873224.024281063] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873224.813359424] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 1.2695 Hz
+[component_container_mt-9] [WARN] [1774873226.628353544] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873227.624565701] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873227.627402725] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [INFO] [1774873227.627589030] [controller_server]: Passing new path to controller.
+[component_container_mt-9] [WARN] [1774873227.680995708] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [INFO] [1774873227.740464076] [lifecycle_manager_navigation]: [34m[1mHave not received a heartbeat from controller_server.[0m[0m
+[component_container_mt-9] [ERROR] [1774873227.740601894] [lifecycle_manager_navigation]: CRITICAL FAILURE: SERVER controller_server IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[component_container_mt-9] [INFO] [1774873227.740740096] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[component_container_mt-9] [INFO] [1774873227.740767858] [lifecycle_manager_navigation]: [34m[1mResetting managed nodes...[0m[0m
+[component_container_mt-9] [INFO] [1774873227.740785801] [lifecycle_manager_navigation]: [34m[1mDeactivating velocity_smoother[0m[0m
+[component_container_mt-9] [INFO] [1774873227.742173576] [velocity_smoother]: Deactivating
+[component_container_mt-9] [INFO] [1774873227.742353901] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[component_container_mt-9] [INFO] [1774873227.990489812] [local_costmap.local_costmap]: Message Filter dropping message: frame 'livox_frame' at time 1774873227.541 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[component_container_mt-9] [WARN] [1774873228.192554544] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [INFO] [1774873228.692478121] [global_costmap.global_costmap]: Message Filter dropping message: frame 'livox_frame' at time 1774873227.608 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[component_container_mt-9] [WARN] [1774873229.828224415] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873229.829669955] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[localization_slam_toolbox_node-8] [INFO] [1774873230.034532801] [slam_toolbox]: Message Filter dropping message: frame 'livox_frame' at time 1774873228.942 for reason 'discarding message because the queue is full'
+[component_container_mt-9] [WARN] [1774873232.821575379] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 0.3344 Hz
+[component_container_mt-9] [WARN] [1774873232.821784585] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873232.821868767] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for compute_path_to_pose
+[component_container_mt-9] [WARN] [1774873232.822759516] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [INFO] [1774873232.823308295] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_mt-9] [WARN] [1774873235.846031466] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873237.001710241] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 0.2395 Hz
+[component_container_mt-9] [WARN] [1774873237.002888687] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873237.002900681] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [WARN] [1774873237.757788646] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [INFO] [1774873238.063051625] [local_costmap.local_costmap]: Message Filter dropping message: frame 'livox_frame' at time 1774873234.140 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[localization_slam_toolbox_node-8] [INFO] [1774873238.148821845] [slam_toolbox]: Message Filter dropping message: frame 'livox_frame' at time 1774873237.341 for reason 'discarding message because the queue is full'
+[component_container_mt-9] [WARN] [1774873239.435516510] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873239.436503661] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for follow_path
+[component_container_mt-9] [INFO] [1774873239.436833287] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[component_container_mt-9] [WARN] [1774873239.439430027] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[component_container_mt-9] [WARN] [1774873239.780727530] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [WARN] [1774873239.972021611] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 1.8688 Hz
+[component_container_mt-9] [WARN] [1774873239.972833330] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [INFO] [1774873239.981005918] [controller_server]: Passing new path to controller.
+[component_container_mt-9] [ERROR] [1774873239.981608654] [controller_server]: Failed to make progress
+[component_container_mt-9] [WARN] [1774873239.981828351] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[component_container_mt-9] [INFO] [1774873239.985025973] [controller_server]: Received a goal, begin computing control effort.
+[component_container_mt-9] [WARN] [1774873240.400694422] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873240.401465138] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [WARN] [1774873240.540855376] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873240.709018519] [local_costmap.local_costmap]: Message Filter dropping message: frame 'livox_frame' at time 1774873236.874 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[localization_slam_toolbox_node-8] [INFO] [1774873240.754800206] [slam_toolbox]: Message Filter dropping message: frame 'livox_frame' at time 1774873240.475 for reason 'discarding message because the queue is full'
+[component_container_mt-9] [WARN] [1774873240.761328695] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873240.762253765] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [INFO] [1774873240.793939348] [lifecycle_manager_navigation]: [34m[1mDeactivating waypoint_follower[0m[0m
+[component_container_mt-9] [INFO] [1774873240.943413277] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 199 X 174 at 0.050000 m/pix
+[component_container_mt-9] [WARN] [1774873241.128564021] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873241.131516520] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [WARN] [1774873241.484474312] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.9105 Hz
+[component_container_mt-9] [WARN] [1774873241.486966882] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873241.672242631] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873241.674285667] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [INFO] [1774873241.674438070] [controller_server]: Passing new path to controller.
+[component_container_mt-9] [INFO] [1774873241.679342930] [waypoint_follower]: Deactivating
+[component_container_mt-9] [INFO] [1774873241.679557350] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[component_container_mt-9] [WARN] [1774873242.080423910] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873242.083007187] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [WARN] [1774873242.829180572] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [WARN] [1774873242.830729585] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [INFO] [1774873243.849613925] [global_costmap.global_costmap]: Message Filter dropping message: frame 'livox_frame' at time 1774873242.541 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[component_container_mt-9] [WARN] [1774873247.548156425] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 0.2121 Hz
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [ERROR] [1774873247.855067416] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873230.541437, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [WARN] [1774873248.320613647] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [ERROR] [1774873248.626855381] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873230.541437, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873248.626855413] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873230.541437, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [ERROR] [1774873250.058781213] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873230.541437, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873250.058844957] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873230.541437, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [WARN] [1774873250.059105019] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_mt-9] [ERROR] [1774873250.364100762] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873230.541437, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873250.364323051] [controller_server]: Failed to obtain robot pose
+[component_container_mt-9] [WARN] [1774873250.364616055] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[component_container_mt-9] [WARN] [1774873250.880405098] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[component_container_mt-9] [INFO] [1774873250.881973239] [controller_server]: Received a goal, begin computing control effort.
+[component_container_mt-9] [ERROR] [1774873250.914716356] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[component_container_mt-9] [INFO] [1774873250.915024553] [lifecycle_manager_navigation]: [34m[1mDeactivating bt_navigator[0m[0m
+[component_container_mt-9] [INFO] [1774873250.915035907] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[component_container_mt-9] [INFO] [1774873250.918158692] [bt_navigator]: Goal canceled
+[component_container_mt-9] [ERROR] [1774873251.085412318] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873230.541437, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873251.085479164] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873230.541437, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873251.186933499] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873230.541437, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873251.187162312] [controller_server]: Failed to obtain robot pose
+[component_container_mt-9] [INFO] [1774873251.187452087] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [ERROR] [1774873252.346771746] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873235.141545, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873252.346772193] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873235.141545, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873253.531137912] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873235.141545, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873253.531305859] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873235.141545, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [ERROR] [1774873254.006636183] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873235.141545, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873254.006636151] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873235.141545, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873254.118076834] [bt_navigator]: Deactivating
+[component_container_mt-9] [INFO] [1774873254.118226870] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[component_container_mt-9] [INFO] [1774873254.242312955] [lifecycle_manager_navigation]: [34m[1mDeactivating behavior_server[0m[0m
+[component_container_mt-9] [ERROR] [1774873254.314745714] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873246.407727, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873254.383625375] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873246.407727, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873255.491095368] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873246.407727, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873255.921883852] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873246.407727, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873255.921883628] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873246.407727, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [INFO] [1774873255.971142542] [behavior_server]: Deactivating
+[component_container_mt-9] [INFO] [1774873255.971330799] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[component_container_mt-9] [INFO] [1774873256.095409161] [lifecycle_manager_navigation]: [34m[1mDeactivating planner_server[0m[0m
+[component_container_mt-9] [ERROR] [1774873256.227680952] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873246.407727, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [ERROR] [1774873256.270997441] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873246.407727, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [INFO] [1774873256.551301122] [planner_server]: Deactivating
+[component_container_mt-9] [INFO] [1774873256.551497216] [global_costmap.global_costmap]: Deactivating
+[component_container_mt-9] [INFO] [1774873256.551575897] [global_costmap.global_costmap]: stvl_layer was deactivated.
+[component_container_mt-9] [ERROR] [1774873256.559618936] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873246.407727, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [INFO] [1774873256.653467433] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[component_container_mt-9] [INFO] [1774873256.653608962] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873256.777928165] [lifecycle_manager_navigation]: [34m[1mDeactivating smoother_server[0m[0m
+[component_container_mt-9] [ERROR] [1774873256.851459137] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873246.807102, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873257.146172627] [smoother_server]: Deactivating
+[component_container_mt-9] [INFO] [1774873257.146372431] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873257.269056974] [lifecycle_manager_navigation]: [34m[1mDeactivating controller_server[0m[0m
+[component_container_mt-9] [ERROR] [1774873257.447746465] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873248.341607, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873257.860521387] [controller_server]: Deactivating
+[component_container_mt-9] [INFO] [1774873257.860731426] [local_costmap.local_costmap]: Deactivating
+[component_container_mt-9] [ERROR] [1774873258.154224749] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1774873229.707607 but the earliest data is at time 1774873248.341607, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] 
+[component_container_mt-9] [INFO] [1774873258.155380873] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[component_container_mt-9] [INFO] [1774873258.279858574] [lifecycle_manager_navigation]: [34m[1mCleaning up velocity_smoother[0m[0m
+[component_container_mt-9] [INFO] [1774873258.832819766] [velocity_smoother]: Cleaning up
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873259.590224373] [lifecycle_manager_navigation]: [34m[1mCleaning up waypoint_follower[0m[0m
+[component_container_mt-9] [INFO] [1774873259.591019047] [waypoint_follower]: Cleaning up
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873261.013802657] [lifecycle_manager_navigation]: [34m[1mCleaning up bt_navigator[0m[0m
+[component_container_mt-9] [INFO] [1774873261.014576061] [bt_navigator]: Cleaning up
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873280.751362015] [bt_navigator]: Completed Cleaning up
+[component_container_mt-9] [INFO] [1774873280.753581128] [lifecycle_manager_navigation]: [34m[1mCleaning up behavior_server[0m[0m
+[component_container_mt-9] [INFO] [1774873280.754932100] [behavior_server]: Cleaning up
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873283.507106849] [lifecycle_manager_navigation]: [34m[1mCleaning up planner_server[0m[0m
+[component_container_mt-9] [INFO] [1774873283.507646995] [planner_server]: Cleaning up
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873284.566038417] [global_costmap.global_costmap]: Cleaning up
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873285.307772924] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[component_container_mt-9] [INFO] [1774873285.308245488] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873285.768947388] [lifecycle_manager_navigation]: [34m[1mCleaning up smoother_server[0m[0m
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873285.770150338] [smoother_server]: Cleaning up
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[component_container_mt-9] [INFO] [1774873286.353450923] [lifecycle_manager_navigation]: [34m[1mCleaning up controller_server[0m[0m
+[component_container_mt-9] [INFO] [1774873286.354270097] [controller_server]: Cleaning up
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[ERROR] [component_container_mt-9]: process has died [pid 8705, exit code -11, cmd '/opt/ros/humble/lib/rclcpp_components/component_container_mt --ros-args --log-level info --ros-args -r __node:=nav2_container --params-file /tmp/tmp0dxlgebj --params-file /tmp/launch_params_ztlsruw5 -r /tf:=tf -r /tf_static:=tf_static'].
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] [pcl::VoxelGrid::applyFilter] Leaf size is too small for the input dataset. Integer indices would overflow.
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+[fastlio_mapping-7] No Effective Points!
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     

@@ -11,14 +11,25 @@ endif()
 find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(std_msgs REQUIRED)
+find_package(geometry_msgs REQUIRED)
+
+find_path(LIBSERIAL_INCLUDE_DIR
+  NAMES libserial/SerialPort.h
+)
+find_library(LIBSERIAL_LIBRARY
+  NAMES serial
+)
+
+if(NOT LIBSERIAL_INCLUDE_DIR OR NOT LIBSERIAL_LIBRARY)
+  message(FATAL_ERROR "LibSerial not found. Please install libserial-dev.")
+endif()
 
 # =====================
 # 头文件路径
 # =====================
 include_directories(
   include
-  /usr/include
-  include/serial
+  ${LIBSERIAL_INCLUDE_DIR}
 )
 
 # =====================
@@ -31,16 +42,15 @@ add_executable(${PROJECT_NAME}
 # =====================
 # 链接依赖库
 # =====================
-find_package(geometry_msgs REQUIRED)
 ament_target_dependencies(${PROJECT_NAME}
   rclcpp
   std_msgs
   geometry_msgs
 )
 
-# 链接系统中的 libserial.so
+# 链接系统中的 libserial
 target_link_libraries(${PROJECT_NAME}
-  serial
+  ${LIBSERIAL_LIBRARY}
 )
 
 # =====================

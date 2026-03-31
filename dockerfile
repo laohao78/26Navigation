@@ -20,6 +20,10 @@ RUN apt-get update && apt-get install python3-pip -y && \
     sudo rosdepc init  && \
     rosdepc update
 
+# 安装串口通信依赖
+RUN apt-get update && apt-get install -y libserial-dev && \
+    apt-get clean && apt autoclean
+
 # 安装 Clang
 RUN apt-get -y install clang  && \
     apt-get -y install clangd  && \

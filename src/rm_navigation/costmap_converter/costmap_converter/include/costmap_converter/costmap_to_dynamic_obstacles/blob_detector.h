@@ -92,13 +92,9 @@ public:
   //! Update internal parameters
   void updateParameters(const cv::SimpleBlobDetector::Params& parameters);
 
-  // virtual void setParams(const cv::SimpleBlobDetector::Params& params) override {
-  //     params_ = params;
-  // }
+  void setParams(const cv::SimpleBlobDetector::Params& params) override;
 
-  // virtual cv::SimpleBlobDetector::Params getParams() const override {
-  //     return params_;
-  // }
+  cv::SimpleBlobDetector::Params getParams() const override;
 
 
 

@@ -15,7 +15,7 @@
 ps -ef | grep bringup_real
 ps -ef |grep rm_serial_driver
 ```
-```
+```sh
 pkill -9 -f ros2
 pkill -9 -f nav2
 pkill -9 -f fastlio
@@ -63,3 +63,9 @@ m123@rm:~/Desktop/shaobing$ ros2 topic list
 /tf
 /tf_static
 /waypoints
+
+
+
+4.812;-2.130
+5.732, -2.644
+4.660, -3.326,
