@@ -139,10 +139,10 @@ controller_server:
       #*******************************************************************************
       # Robot
       #*******************************************************************************
-      max_vel_x: 5.0     #thth        #最大平移速度
-      max_vel_x_backwards: 1.5         #最大后退速度
+      max_vel_x: 6.6     #thth        #最大平移速度
+      max_vel_x_backwards: 6.6         #最大后退速度
       max_vel_theta: 1.5     #thth         #最大转向角速度
-      acc_lim_x: 3.0       #thth            #最大平移加速度
+      acc_lim_x: 3.5       #thth            #最大平移加速度
       acc_lim_theta: 1.0    #thth                #最大角加速度
       is_footprint_dynamic: True           #如果为真，在检查轨迹可行性之前更新足迹
       use_proportional_saturation: False    #如果为true，则按比例减少所有扭曲分量（线性x和y以及角度z）（如果任何扭曲分量超过其相应的界限），而不是单独饱和每个扭曲分量
@@ -158,8 +158,8 @@ controller_server:
       #*******************************************************************************
       # Robot/Omni 此部分参数仅适用于全方位移动机器人
       #*******************************************************************************
-      max_vel_y: 5.0   # thth       #最大横移速度
-      acc_lim_y: 3.0   # thth        #最大横移加速度
+      max_vel_y: 6.6   # thth       #最大横移速度
+      acc_lim_y: 3.5   # thth        #最大横移加速度
 
       #*******************************************************************************
       # GoalTolerance 目标容差
@@ -169,7 +169,7 @@ controller_server:
       #*******************************************************************************
       # Obstacles 障碍物
       #*******************************************************************************
-      min_obstacle_dist: 0.45   # thth 允许更近距离 wwt
+      min_obstacle_dist: 0.25   # thth 允许更近距离 wwt
       inflation_dist: 0.60      # thth 缓冲区更小 wwt
       dynamic_obstacle_inflation_dist: 0.4   #thth具有非零惩罚成本的动态障碍物预测位置周围的缓冲区（应大于min_obstacle_dist才能生效)
       include_dynamic_obstacles: True             #预测动态障碍物周围的缓冲区，用于增加安全裕度。此缓冲区内具有非零的惩罚代价
@@ -186,8 +186,8 @@ controller_server:
       # Obstacle - Velocity ratio parameters 该组包含用于根据障碍物 proximity 动态调整机器人速度的设置。
       #*******************************************************************************
       obstacle_proximity_ratio_max_vel: 1.0     #由于接近静态障碍物而降低速度时用作上限的比率。
-      obstacle_proximity_lower_bound: 0.5       #需要降低速度的静态障碍物距离 (米)
-      obstacle_proximity_upper_bound: 1.0       #应该保持较高速度的静态障碍物距离 (米)
+      obstacle_proximity_lower_bound: 0.4       #需要降低速度的静态障碍物距离 (米)
+      obstacle_proximity_upper_bound: 0.8       #应该保持较高速度的静态障碍物距离 (米)
 
       #*******************************************************************************
       # Optimization 优化
@@ -211,7 +211,7 @@ controller_server:
       weight_kinematics_turning_radius: 0.1   #强制最小转弯半径（小车型机器人）的优化权重
       weight_optimaltime: 0.05            #优化轨迹并尽量缩短运动时间的权重，确保在规定的时间内到达目标
       weight_shortest_path: 0.2               #倾向于选择更短的路径，路径可能更加弯曲或不平坦
-      weight_obstacle: 60.0       #thth           #与障碍物保持最小距离的权重
+      weight_obstacle: 35.0       #thth           #与障碍物保持最小距离的权重
       weight_inflation: 0.2                   #优化轨迹并尽量避免膨胀区域的权重 (权重应设置较小)
       weight_dynamic_obstacle: 20.0    #thth      #与动态障碍物保持最小距离的权重
       weight_dynamic_obstacle_inflation: 0.2  #优化轨迹并尽量避免动态障碍物膨胀区域的权重 (权重应设置较小)
@@ -265,7 +265,7 @@ local_costmap:
       width: 6
       height: 6
       resolution: 0.05   #thth 局部代价地图分辨率
-      robot_radius: 0.4 #thth 机器人半径
+      robot_radius: 0.43 #thth 机器人半径
       plugins: ["obstacle_layer", "inflation_layer"]
       obstacle_layer:
         plugin: "nav2_costmap_2d::ObstacleLayer"
@@ -283,8 +283,8 @@ local_costmap:
           data_type: "LaserScan"
       inflation_layer:
         plugin: "nav2_costmap_2d::InflationLayer"
-        cost_scaling_factor: 2.0       #thth 代价缩放因子
-        inflation_radius: 0.8         #thth 膨胀半径
+        cost_scaling_factor: 6.0       #thth 代价缩放因子
+        inflation_radius: 0.5         #thth 膨胀半径
       always_send_full_costmap: false #thth 从true→false，只发送更新区域，避免代价地图全量刷新导致的“瞬时蓝色区”
 
 
@@ -296,7 +296,7 @@ global_costmap:
       global_frame: map
       robot_base_frame: base_link
       use_sim_time: False
-      robot_radius: 0.4  #thth 机器人半径
+      robot_radius: 0.43  #thth 机器人半径
       resolution: 0.04  #thth 全局代价地图分辨率
       track_unknown_space: true
       plugins: ["static_layer", "stvl_layer", "inflation_layer"]
@@ -350,8 +350,8 @@ global_costmap:
         map_subscribe_transient_local: True
       inflation_layer:
         plugin: "nav2_costmap_2d::InflationLayer"
-        cost_scaling_factor: 3.0   #thth 代价缩放因子（与局部地图对齐）
-        inflation_radius: 1.0      #thth 膨胀半径
+        cost_scaling_factor: 5.0   #thth 代价缩放因子（与局部地图对齐）
+        inflation_radius: 0.8      #thth 膨胀半径
       always_send_full_costmap: True
 
 map_saver:
@@ -402,11 +402,11 @@ velocity_smoother:
     smoothing_frequency: 20.0
     scale_velocities: False 
     feedback: "OPEN_LOOP" 
-    max_velocity: [5.0, 5.0, 1.5]  #thth 最大速度
-    min_velocity: [-5.0, -5.0, -1.5] #thth 最小速度
+    max_velocity: [6.6, 6.6, 1.5]  #thth 最大速度
+    min_velocity: [-6.6, -6.6, -1.5] #thth 最小速度
     deadband_velocity: [0.0, 0.0, 0.0]
     velocity_timeout: 1.0
-    max_decel: [-3.0, -3.0, -1.5]   # smoother同步
-    max_accel: [3.0, 3.0, 1.5]
+    max_decel: [-3.5, -3.5, -1.5]   # smoother同步
+    max_accel: [3.5, 3.5, 1.5]
     odom_topic: "Odometry"
     odom_duration: 0.1

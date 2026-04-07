@@ -313,10 +313,11 @@ public:
         robot_hp            = robot_hp_union.UInt16;
         robot_id            = recv_buf[11];
         if(robot_id==107){
-            robot_id=0; //蓝色
+            robot_id=1; //zijishi蓝色
         }else if(robot_id==7){
-            robot_id=1;
+            robot_id=0;
         }
+ 
         game_progress       = (packed >> 4) & 0x0F;
         //game_progress       = 4 ;
         hp_deduction_reason = packed & 0x0F;

@@ -10,11 +10,19 @@ class CmdVelWzPublisher(Node):
     def __init__(self):
         super().__init__('cmd_vel_wz_pub')
         self.publisher_ = self.create_publisher(Float32, '/cmd_vel_wz', 10)
-        self.timer = self.create_timer(0.3, self.timer_callback)  # 每秒发布一次
+        self.publish_period = 0.3
+        self.target_wz = 5.0
+        self.ramp_rate = 1.0  # rad/s^2，每秒变化量
+        self.current_wz = 0.0
+        self.timer = self.create_timer(self.publish_period, self.timer_callback)
 
     def timer_callback(self):
         msg = Float32()
-        msg.data = 0.5   # wz (rad/s)
+        step = self.ramp_rate * self.publish_period
+        if self.current_wz < self.target_wz:
+            self.current_wz = min(self.current_wz + step, self.target_wz)
+
+        msg.data = self.current_wz  # wz (rad/s)
         self.publisher_.publish(msg)
         self.get_logger().info(f'Published: wz={msg.data}')
 

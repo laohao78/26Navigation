@@ -150,6 +150,12 @@ private:
 
         driver_->nav_data(cmd_vx, cmd_vy, cmd_decision_wz,
                           cmd_yaw, cmd_pitch, control_flag_);
+        std::cout << "\033[32m[TX] yaw=" 
+                << cmd_yaw * 180.0f / M_PI
+                << " deg, pitch=" 
+                << cmd_pitch * 180.0f / M_PI
+                << " deg\033[0m" 
+                << std::endl;
     }
 
     void recvLoop()
@@ -173,7 +179,7 @@ private:
                     "robot_hp=%u  robot_id=%u  "
                     "game_progress=%u  hp_deduction_reason=%u\033[0m",
                     yaw, pitch,
-                    robot_hp, robot_id,
+                    robot_hp, (uint16_t)robot_id,
                     game_progress, hp_deduction_reason);
 
                 // 云台反馈 [yaw, pitch]

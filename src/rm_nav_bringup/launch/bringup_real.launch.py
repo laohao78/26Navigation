@@ -273,7 +273,7 @@ def generate_launch_description():
                     slam_toolbox_localization_file_dir,
                     {'use_sim_time': use_sim_time,
                     'map_file_name': slam_toolbox_map_dir,
-                    'map_start_pose': [0.0, 0.0, 0.0]}
+                    'map_start_pose': [0.2,-0.7, 1.57]}
                 ],
             ),
 

@@ -38274,4 +38274,391 @@
 [component_container_mt-9] 
 [fastlio_mapping-7] No Effective Points!
 [fastlio_mapping-7] No Effective Points!
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   [INFO] [launch]: All log files can be found below /home/jetson/.ros/log/2026-04-03-09-20-59-594652-ubuntu-5253
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [5280]
+[INFO] [livox_ros_driver2_node-2]: process started with pid [5282]
+[INFO] [complementary_filter_node-3]: process started with pid [5284]
+[INFO] [ground_segmentation_node-4]: process started with pid [5287]
+[INFO] [pointcloud_to_laserscan_node-5]: process started with pid [5289]
+[INFO] [static_transform_publisher-6]: process started with pid [5292]
+[INFO] [fastlio_mapping-7]: process started with pid [5295]
+[INFO] [localization_slam_toolbox_node-8]: process started with pid [5297]
+[INFO] [component_container_mt-9]: process started with pid [5300]
+[INFO] [rviz2-10]: process started with pid [5303]
+[complementary_filter_node-3] [INFO] [1775179260.820376107] [complementary_filter_gain_node]: Starting ComplementaryFilterROS
+[robot_state_publisher-1] [WARN] [1775179260.824291758] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-1] [INFO] [1775179260.824456227] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-1] [INFO] [1775179260.824557263] [robot_state_publisher]: got segment livox_frame
+[robot_state_publisher-1] [INFO] [1775179260.824569617] [robot_state_publisher]: got segment wheel_1
+[robot_state_publisher-1] [INFO] [1775179260.824577874] [robot_state_publisher]: got segment wheel_2
+[robot_state_publisher-1] [INFO] [1775179260.824584595] [robot_state_publisher]: got segment wheel_3
+[robot_state_publisher-1] [INFO] [1775179260.824590707] [robot_state_publisher]: got segment wheel_4
+[livox_ros_driver2_node-2] [INFO] [1775179260.837911070] [livox_lidar_publisher]: Livox Ros Driver2 Version: 1.0.0
+[livox_ros_driver2_node-2] [INFO] [1775179260.840975256] [livox_lidar_publisher]: Data Source is raw lidar.
+[livox_ros_driver2_node-2] [INFO] [1775179260.841057218] [livox_lidar_publisher]: Config file : /home/jetson/Desktop/shaobing/26Navigation/src/rm_nav_bringup/launch/../config/reality/MID360_config.json
+[livox_ros_driver2_node-2] LdsLidar *GetInstance
+[livox_ros_driver2_node-2] config lidar type: 8
+[static_transform_publisher-6] [INFO] [1775179260.842392679] [static_transform_publisher_NZX2jxLdqVLbBUaK]: Spinning until stopped - publishing transform
+[static_transform_publisher-6] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-6] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-6] from 'odom' to 'lidar_odom'
+[livox_ros_driver2_node-2] successfully parse base config, counts: 1
+[localization_slam_toolbox_node-8] [INFO] [1775179260.846587756] [slam_toolbox]: Node using stack size 40000000
+[livox_ros_driver2_node-2] [INFO] [1775179260.847617227] [livox_lidar_publisher]: Init lds lidar success!
+[pointcloud_to_laserscan_node-5] [INFO] [1775179260.902952852] [pointcloud_to_laserscan]: Got a subscriber to laserscan, starting pointcloud subscriber
+[localization_slam_toolbox_node-8] [INFO] [1775179260.936171125] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[localization_slam_toolbox_node-8] [INFO] [1775179260.936883981] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[localization_slam_toolbox_node-8] [ERROR] [1775179260.953621853] [slam_toolbox]: serialization::Read: Failed to open requested file: /home/jetson/Desktop/shaobing/26Navigation/install/rm_nav_bringup/share/rm_nav_bringup/map/2026H.
+[localization_slam_toolbox_node-8] [ERROR] [1775179260.953745644] [slam_toolbox]: DeserializePoseGraph: Failed to read file: /home/jetson/Desktop/shaobing/26Navigation/install/rm_nav_bringup/share/rm_nav_bringup/map/2026H.
+[component_container_mt-9] [INFO] [1775179260.993205519] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[fastlio_mapping-7] [INFO] [1775179261.011565006] [laser_mapping]: p_pre->lidar_type 1
+[fastlio_mapping-7] Multi thread started 
+[fastlio_mapping-7] ~~~~/home/jetson/Desktop/shaobing/26Navigation/src/rm_localization/FAST_LIO/ file opened
+[ground_segmentation_node-4] [INFO] [1775179261.019894361] [ground_segmentation]: Segmentation node initialized
+[component_container_mt-9] [INFO] [1775179261.024462352] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[component_container_mt-9] [INFO] [1775179261.025412518] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[fastlio_mapping-7] [INFO] [1775179261.040626055] [laser_mapping]: Node init finished.
+[component_container_mt-9] [INFO] [1775179261.063921332] [controller_server]: 
+[component_container_mt-9] 	controller_server lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1775179261.078892983] [controller_server]: Creating controller server
+[component_container_mt-9] [INFO] [1775179261.096487039] [local_costmap.local_costmap]: 
+[component_container_mt-9] 	local_costmap lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1775179261.100233329] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+[component_container_mt-9] [INFO] [1775179261.105209947] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[component_container_mt-9] [INFO] [1775179261.109609629] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[component_container_mt-9] [INFO] [1775179261.109662660] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[component_container_mt-9] [INFO] [1775179261.131920527] [smoother_server]: 
+[component_container_mt-9] 	smoother_server lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1775179261.135764749] [smoother_server]: Creating smoother server
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+[component_container_mt-9] [INFO] [1775179261.140543134] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[component_container_mt-9] [INFO] [1775179261.143033811] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[component_container_mt-9] [INFO] [1775179261.143095483] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[component_container_mt-9] [INFO] [1775179261.167280278] [planner_server]: 
+[component_container_mt-9] 	planner_server lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1775179261.171061356] [planner_server]: Creating
+[component_container_mt-9] [INFO] [1775179261.188258659] [global_costmap.global_costmap]: 
+[component_container_mt-9] 	global_costmap lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1775179261.189740603] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+[component_container_mt-9] [INFO] [1775179261.195595154] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[component_container_mt-9] [INFO] [1775179261.206580102] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[component_container_mt-9] [INFO] [1775179261.206648303] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[component_container_mt-9] [INFO] [1775179261.228919612] [behavior_server]: 
+[component_container_mt-9] 	behavior_server lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+[component_container_mt-9] [INFO] [1775179261.237501510] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[component_container_mt-9] [INFO] [1775179261.242167369] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[component_container_mt-9] [INFO] [1775179261.242241394] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[component_container_mt-9] [INFO] [1775179261.260655233] [bt_navigator]: 
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+[component_container_mt-9] 	bt_navigator lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1775179261.260770895] [bt_navigator]: Creating
+[component_container_mt-9] [INFO] [1775179261.264000640] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[component_container_mt-9] [INFO] [1775179261.265920687] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[component_container_mt-9] [INFO] [1775179261.266000985] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[component_container_mt-9] [INFO] [1775179261.283630342] [waypoint_follower]: 
+[component_container_mt-9] 	waypoint_follower lifecycle node launched. 
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1775179261.285571447] [waypoint_follower]: Creating
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+[component_container_mt-9] [INFO] [1775179261.289203738] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[component_container_mt-9] [INFO] [1775179261.291368391] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[component_container_mt-9] [INFO] [1775179261.291423726] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[component_container_mt-9] [INFO] [1775179261.313035241] [velocity_smoother]: 
+[component_container_mt-9] 	velocity_smoother lifecycle node launched. 
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+[component_container_mt-9] 	Waiting on external lifecycle transitions to activate
+[component_container_mt-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_mt-9] [INFO] [1775179261.316786075] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[component_container_mt-9] [INFO] [1775179261.318904994] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_mt-9] [INFO] [1775179261.318948456] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_mt-9] [INFO] [1775179261.332150863] [lifecycle_manager_navigation]: Creating
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_navigation' in container '/nav2_container'
+[component_container_mt-9] [INFO] [1775179261.338199486] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[component_container_mt-9] [INFO] [1775179261.358327585] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[component_container_mt-9] [INFO] [1775179261.358416909] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[component_container_mt-9] [INFO] [1775179261.359036858] [controller_server]: Configuring controller interface
+[component_container_mt-9] [INFO] [1775179261.359374531] [controller_server]: getting goal checker plugins..
+[component_container_mt-9] [INFO] [1775179261.359503475] [controller_server]: Controller frequency set to 20.0000Hz
+[component_container_mt-9] [INFO] [1775179261.359563259] [local_costmap.local_costmap]: Configuring
+[component_container_mt-9] [INFO] [1775179261.366694992] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[component_container_mt-9] [INFO] [1775179261.375166636] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[component_container_mt-9] [INFO] [1775179261.382829988] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[component_container_mt-9] [INFO] [1775179261.382900205] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[component_container_mt-9] [INFO] [1775179261.384556186] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[component_container_mt-9] [INFO] [1775179261.403927712] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[component_container_mt-9] [INFO] [1775179261.406105358] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[component_container_mt-9] [INFO] [1775179261.406697752] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[component_container_mt-9] [INFO] [1775179261.422983486] [controller_server]: Created controller : FollowPath of type teb_local_planner::TebLocalPlannerROS
+[component_container_mt-9] [WARN] [1775179261.423345835] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[component_container_mt-9] [INFO] [1775179261.453577941] [TEBLocalPlanner]: No robot footprint model specified for trajectory optimization. Using point-shaped model.
+[component_container_mt-9] [INFO] [1775179261.454242376] [controller_server]: Parallel planning in distinctive topologies disabled.
+[component_container_mt-9] [INFO] [1775179261.454639257] [controller_server]: No costmap conversion plugin specified. All occupied costmap cells are treaten as point obstacles.
+[component_container_mt-9] [WARN] [1775179261.454754919] [controller_server]: The inscribed radius of the footprint specified for TEB optimization (0.000000) + min_obstacle_dist (0.250000) are smaller than the inscribed radius of the robot's footprint in the costmap parameters (0.431493, including 'footprint_padding'). Infeasible optimziation results might occur frequently!
+[component_container_mt-9] [INFO] [1775179261.466361545] [controller_server]: Controller Server has FollowPath  controllers available.
+[component_container_mt-9] [INFO] [1775179261.477649090] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[component_container_mt-9] [INFO] [1775179261.477994765] [smoother_server]: Configuring smoother server
+[component_container_mt-9] [INFO] [1775179261.487711716] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[component_container_mt-9] [INFO] [1775179261.488758374] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[component_container_mt-9] [INFO] [1775179261.497809578] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[component_container_mt-9] [INFO] [1775179261.498027365] [planner_server]: Configuring
+[component_container_mt-9] [INFO] [1775179261.498082732] [global_costmap.global_costmap]: Configuring
+[component_container_mt-9] [INFO] [1775179261.504625016] [global_costmap.global_costmap]: Using plugin "static_layer"
+[component_container_mt-9] [INFO] [1775179261.508021854] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[component_container_mt-9] [INFO] [1775179261.509596321] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[component_container_mt-9] [INFO] [1775179261.509656361] [global_costmap.global_costmap]: Using plugin "stvl_layer"
+[component_container_mt-9] [INFO] [1775179261.563567919] [global_costmap.global_costmap]: stvl_layer being initialized as SpatioTemporalVoxelLayer!
+[component_container_mt-9] [INFO] [1775179261.563657402] [global_costmap.global_costmap]: stvl_layer's global frame is map.
+[rviz2-10] [INFO] [1775179261.564169466] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-10] [INFO] [1775179261.564356113] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[component_container_mt-9] [INFO] [1775179261.567114440] [global_costmap.global_costmap]: stvl_layer loaded parameters from parameter server.
+[component_container_mt-9] [INFO] [1775179261.577786773] [global_costmap.global_costmap]: stvl_layer created underlying voxel grid.
+[component_container_mt-9] [INFO] [1775179261.581937496] [global_costmap.global_costmap]: Voxel filter activated.
+[component_container_mt-9] [INFO] [1775179261.590806085] [global_costmap.global_costmap]: Passthough filter activated.
+[component_container_mt-9] [INFO] [1775179261.595154913] [global_costmap.global_costmap]: stvl_layer initialization complete!
+[component_container_mt-9] [INFO] [1775179261.595238764] [global_costmap.global_costmap]: Initialized plugin "stvl_layer"
+[component_container_mt-9] [INFO] [1775179261.595253870] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[component_container_mt-9] [INFO] [1775179261.596534509] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[rviz2-10] [INFO] [1775179261.600433649] [rviz2]: Stereo is NOT SUPPORTED
+[component_container_mt-9] [INFO] [1775179261.607172118] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[component_container_mt-9] [INFO] [1775179261.607246687] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[component_container_mt-9] [INFO] [1775179261.608633227] [planner_server]: Planner Server has GridBased  planners available.
+[component_container_mt-9] [INFO] [1775179261.621653916] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[component_container_mt-9] [INFO] [1775179261.621933503] [behavior_server]: Configuring
+[component_container_mt-9] [INFO] [1775179261.630350484] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[component_container_mt-9] [INFO] [1775179261.632476188] [behavior_server]: Configuring spin
+[component_container_mt-9] [INFO] [1775179261.642832834] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[component_container_mt-9] [INFO] [1775179261.645188966] [behavior_server]: Configuring backup
+[component_container_mt-9] [INFO] [1775179261.653657186] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[component_container_mt-9] [INFO] [1775179261.655808109] [behavior_server]: Configuring drive_on_heading
+[component_container_mt-9] [INFO] [1775179261.664103443] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[component_container_mt-9] [INFO] [1775179261.666104300] [behavior_server]: Configuring wait
+[component_container_mt-9] [INFO] [1775179261.674447032] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[component_container_mt-9] [INFO] [1775179261.674696823] [bt_navigator]: Configuring
+[rviz2-10] [ERROR] [1775179261.741617228] [rviz2]: PluginlibFactory: The plugin for class 'nav2_rviz_plugins/ParticleCloud' failed to load. Error: According to the loaded plugin descriptions the class nav2_rviz_plugins/ParticleCloud with base class type rviz_common::Display does not exist. Declared types are  rviz_default_plugins/AccelStamped rviz_default_plugins/Axes rviz_default_plugins/Camera rviz_default_plugins/DepthCloud rviz_default_plugins/Effort rviz_default_plugins/FluidPressure rviz_default_plugins/Grid rviz_default_plugins/GridCells rviz_default_plugins/Illuminance rviz_default_plugins/Image rviz_default_plugins/InteractiveMarkers rviz_default_plugins/LaserScan rviz_default_plugins/Map rviz_default_plugins/Marker rviz_default_plugins/MarkerArray rviz_default_plugins/Odometry rviz_default_plugins/Path rviz_default_plugins/PointCloud rviz_default_plugins/PointCloud2 rviz_default_plugins/PointStamped rviz_default_plugins/Polygon rviz_default_plugins/Pose rviz_default_plugins/PoseArray rviz_default_plugins/PoseWithCovariance rviz_default_plugins/Range rviz_default_plugins/RelativeHumidity rviz_default_plugins/RobotModel rviz_default_plugins/TF rviz_default_plugins/Temperature rviz_default_plugins/TwistStamped rviz_default_plugins/Wrench
+[pointcloud_to_laserscan_node-5] [WARN] [1775179261.774918228] [pointcloud_to_laserscan]: New subscription discovered on topic '/scan', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY_QOS_POLICY
+[component_container_mt-9] [INFO] [1775179261.791630767] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[component_container_mt-9] [INFO] [1775179261.792112171] [waypoint_follower]: Configuring
+[component_container_mt-9] [INFO] [1775179261.822714979] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[component_container_mt-9] [INFO] [1775179261.823510310] [waypoint_follower]: Waypoint pause duration is set to zero, disabling task executor plugin.
+[component_container_mt-9] [INFO] [1775179261.824258338] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[component_container_mt-9] [INFO] [1775179261.824617999] [velocity_smoother]: Configuring velocity smoother
+[rviz2-10] [ERROR] [1775179261.825049797] [rviz2]: PluginlibFactory: The plugin for class 'nav2_rviz_plugins/GoalTool' failed to load. Error: According to the loaded plugin descriptions the class nav2_rviz_plugins/GoalTool with base class type rviz_common::Tool does not exist. Declared types are  rviz_default_plugins/FocusCamera rviz_default_plugins/Interact rviz_default_plugins/Measure rviz_default_plugins/MoveCamera rviz_default_plugins/PublishPoint rviz_default_plugins/Select rviz_default_plugins/SetGoal rviz_default_plugins/SetInitialPose
+[component_container_mt-9] [INFO] [1775179261.832481888] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[component_container_mt-9] [INFO] [1775179261.832880017] [controller_server]: Activating
+[component_container_mt-9] [INFO] [1775179261.833039589] [local_costmap.local_costmap]: Activating
+[component_container_mt-9] [INFO] [1775179261.833074505] [local_costmap.local_costmap]: Checking transform
+[component_container_mt-9] [INFO] [1775179261.833140657] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[rviz2-10] [ERROR] [1775179261.866406580] [rviz2]: PluginlibFactory: The plugin for class 'nav2_rviz_plugins/Navigation 2' failed to load. Error: According to the loaded plugin descriptions the class nav2_rviz_plugins/Navigation 2 with base class type rviz_common::Panel does not exist. Declared types are  slam_toolbox::SlamToolboxPlugin
+[component_container_mt-9] [INFO] [1775179262.333187340] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[component_container_mt-9] [INFO] [1775179262.833195566] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[livox_ros_driver2_node-2] GetFreeIndex key:livox_lidar_1728227520.
+[livox_ros_driver2_node-2] extrinsic rpy 180 0 -90
+[livox_ros_driver2_node-2] Lidar[0] storage queue size: 16
+[livox_ros_driver2_node-2] set pcl data type, handle: 1728227520, data type: 1
+[livox_ros_driver2_node-2] set scan pattern, handle: 1728227520, scan pattern: 0
+[livox_ros_driver2_node-2] begin to change work mode to 'Normal', handle: 1728227520
+[livox_ros_driver2_node-2] successfully set data type, handle: 1728227520, set_bit: 2
+[livox_ros_driver2_node-2] successfully set pattern mode, handle: 1728227520, set_bit: 0
+[livox_ros_driver2_node-2] successfully set lidar attitude, ip: 192.168.2.103
+[livox_ros_driver2_node-2] successfully change work mode, handle: 1728227520
+[livox_ros_driver2_node-2] successfully enable Livox Lidar imu, ip: 192.168.2.103
+[component_container_mt-9] [INFO] [1775179263.333186322] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[component_container_mt-9] [INFO] [1775179263.833193535] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[livox_ros_driver2_node-2] [INFO] [1775179263.848315917] [livox_lidar_publisher]: livox/imu publish use imu format
+[livox_ros_driver2_node-2] [INFO] [1775179263.854169038] [livox_lidar_publisher]: livox/lidar publish use pointcloud2 and custom format
+[localization_slam_toolbox_node-8] [INFO] [1775179263.863139190] [slam_toolbox]: Message Filter dropping message: frame 'livox_frame' at time 1775179260.850 for reason 'discarding message because the queue is full'
+[fastlio_mapping-7] [WARN] [1775179263.868781788] [laser_mapping]: No point, skip this scan!
+[fastlio_mapping-7] 
+[fastlio_mapping-7] [WARN] [1775179263.878853454] [laser_mapping]: No point, skip this scan!
+[fastlio_mapping-7] 
+[fastlio_mapping-7] [WARN] [1775179263.888792529] [laser_mapping]: No point, skip this scan!
+[fastlio_mapping-7] 
+[fastlio_mapping-7] [WARN] [1775179263.898793467] [laser_mapping]: No point, skip this scan!
+[fastlio_mapping-7] 
+[fastlio_mapping-7] [WARN] [1775179263.908779363] [laser_mapping]: No point, skip this scan!
+[fastlio_mapping-7] 
+[fastlio_mapping-7] IMU Initial Done
+[fastlio_mapping-7] [WARN] [1775179263.918932352] [laser_mapping]: No point, skip this scan!
+[fastlio_mapping-7] 
+[fastlio_mapping-7] [INFO] [1775179263.930551253] [laser_mapping]: Initialize the map kdtree
+[localization_slam_toolbox_node-8] [WARN] [1775179264.030537835] [slam_toolbox]: minimum laser range setting (0.0 m) exceeds the capabilities of the used Lidar (0.4 m)
+[localization_slam_toolbox_node-8] [WARN] [1775179264.030936990] [slam_toolbox]: maximum laser range setting (20.0 m) exceeds the capabilities of the used Lidar (10.0 m)
+[rviz2-10] [INFO] [1775179264.201900961] [rviz]: Message Filter dropping message: frame 'livox_frame' at time 1775179260.919 for reason 'discarding message because the queue is full'
+[component_container_mt-9] [INFO] [1775179264.333294581] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1775179264.319014 but the earliest data is at time 1775179264.419806, when looking up transform from frame [base_link] to frame [map]
+[component_container_mt-9] [INFO] [1775179264.833543809] [local_costmap.local_costmap]: start
+[component_container_mt-9] [INFO] [1775179264.885286709] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[rviz2-10] [INFO] [1775179264.911734696] [rviz2]: Trying to create a map of size 120 x 120 using 1 swatches
+[component_container_mt-9] [INFO] [1775179264.994567898] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[component_container_mt-9] [INFO] [1775179264.994647908] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[component_container_mt-9] [INFO] [1775179264.995093949] [smoother_server]: Activating
+[component_container_mt-9] [INFO] [1775179264.995156997] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[component_container_mt-9] [INFO] [1775179265.100667862] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[component_container_mt-9] [INFO] [1775179265.100791334] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[component_container_mt-9] [INFO] [1775179265.101357966] [planner_server]: Activating
+[component_container_mt-9] [INFO] [1775179265.101448985] [global_costmap.global_costmap]: Activating
+[component_container_mt-9] [INFO] [1775179265.101477213] [global_costmap.global_costmap]: Checking transform
+[component_container_mt-9] [INFO] [1775179265.101594508] [global_costmap.global_costmap]: start
+[component_container_mt-9] [INFO] [1775179265.101622223] [global_costmap.global_costmap]: stvl_layer was activated.
+[component_container_mt-9] [WARN] [1775179265.301837278] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[component_container_mt-9] [INFO] [1775179265.304046135] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[component_container_mt-9] [INFO] [1775179265.306201833] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[rviz2-10] [INFO] [1775179265.326684505] [rviz2]: Trying to create a map of size 125 x 125 using 1 swatches
+[component_container_mt-9] [INFO] [1775179265.411897400] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[component_container_mt-9] [INFO] [1775179265.411970593] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[component_container_mt-9] [INFO] [1775179265.412711487] [behavior_server]: Activating
+[component_container_mt-9] [INFO] [1775179265.412768455] [behavior_server]: Activating spin
+[component_container_mt-9] [INFO] [1775179265.412805035] [behavior_server]: Activating backup
+[component_container_mt-9] [INFO] [1775179265.412880629] [behavior_server]: Activating drive_on_heading
+[component_container_mt-9] [INFO] [1775179265.412900887] [behavior_server]: Activating wait
+[component_container_mt-9] [INFO] [1775179265.412922746] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[component_container_mt-9] [WARN] [1775179265.501754470] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[component_container_mt-9] [INFO] [1775179265.519451123] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[component_container_mt-9] [INFO] [1775179265.519536766] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[component_container_mt-9] [INFO] [1775179265.520102950] [bt_navigator]: Activating
+[component_container_mt-9] [INFO] [1775179265.604870636] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[component_container_mt-9] [WARN] [1775179265.701745752] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[component_container_mt-9] [INFO] [1775179265.711852990] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[component_container_mt-9] [INFO] [1775179265.711929064] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[component_container_mt-9] [INFO] [1775179265.712617888] [waypoint_follower]: Activating
+[component_container_mt-9] [INFO] [1775179265.712676519] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[component_container_mt-9] [INFO] [1775179265.820475361] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[component_container_mt-9] [INFO] [1775179265.820553835] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[component_container_mt-9] [INFO] [1775179265.821117235] [velocity_smoother]: Activating
+[component_container_mt-9] [INFO] [1775179265.821228481] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[component_container_mt-9] [WARN] [1775179265.901733705] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[component_container_mt-9] [INFO] [1775179265.929391242] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[component_container_mt-9] [INFO] [1775179265.929467091] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[component_container_mt-9] [INFO] [1775179265.929505592] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[component_container_mt-9] [INFO] [1775179265.954751814] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 105 X 102 at 0.050000 m/pix
+[rviz2-10] [INFO] [1775179265.967697750] [rviz2]: Trying to create a map of size 105 x 102 using 1 swatches
+[rviz2-10] [INFO] [1775179266.511236297] [rviz2]: Trying to create a map of size 105 x 102 using 1 swatches
+[rviz2-10] [INFO] [1775179270.992459410] [rviz2]: Trying to create a map of size 105 x 136 using 1 swatches
+[component_container_mt-9] [INFO] [1775179271.101738902] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 105 X 136 at 0.050000 m/pix
+[rviz2-10] [INFO] [1775179271.312336248] [rviz2]: Trying to create a map of size 105 x 136 using 1 swatches
+[rviz2-10] [INFO] [1775179273.933436172] [rviz]: Message Filter dropping message: frame 'livox_frame' at time 1775179263.852 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[fastlio_mapping-7] catch sig %d2
+[INFO] [complementary_filter_node-3]: process has finished cleanly [pid 5284]
+[INFO] [pointcloud_to_laserscan_node-5]: process has finished cleanly [pid 5289]
+[INFO] [static_transform_publisher-6]: process has finished cleanly [pid 5292]
+[INFO] [robot_state_publisher-1]: process has finished cleanly [pid 5280]
+[INFO] [localization_slam_toolbox_node-8]: process has finished cleanly [pid 5297]
+[INFO] [fastlio_mapping-7]: process has finished cleanly [pid 5295]
+[INFO] [ground_segmentation_node-4]: process has finished cleanly [pid 5287]
+[INFO] [rviz2-10]: process has finished cleanly [pid 5303]
+[INFO] [component_container_mt-9]: sending signal 'SIGINT' to process[component_container_mt-9]
+[INFO] [livox_ros_driver2_node-2]: sending signal 'SIGINT' to process[livox_ros_driver2_node-2]
+[component_container_mt-9] [INFO] [1775179288.892318330] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[component_container_mt-9] [INFO] [1775179288.892457993] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[component_container_mt-9] [INFO] [1775179288.892579095] [velocity_smoother]: Deactivating
+[component_container_mt-9] [INFO] [1775179288.892624316] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[localization_slam_toolbox_node-8] [INFO] [1775179288.892324250] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rviz2-10] [INFO] [1775179288.892350621] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[pointcloud_to_laserscan_node-5] [INFO] [1775179288.892338716] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-6] [INFO] [1775179288.892347709] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-1] [INFO] [1775179288.892352029] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[livox_ros_driver2_node-2] [INFO] [1775179288.892353022] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[complementary_filter_node-3] [INFO] [1775179288.892659520] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[complementary_filter_node-3] [INFO] [1775179288.893961236] [complementary_filter_gain_node]: Destroying ComplementaryFilterROS
+[ground_segmentation_node-4] [INFO] [1775179288.893392724] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[component_container_mt-9] [INFO] [1775179288.903088001] [velocity_smoother]: Cleaning up
+[component_container_mt-9] [INFO] [1775179288.903187340] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[component_container_mt-9] [INFO] [1775179288.903208078] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[component_container_mt-9] [INFO] [1775179288.903250387] [waypoint_follower]: Deactivating
+[component_container_mt-9] [INFO] [1775179288.903268021] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[component_container_mt-9] [INFO] [1775179288.932271700] [lifecycle_manager_navigation]: [34m[1mHave not received a heartbeat from waypoint_follower.[0m[0m
+[component_container_mt-9] [ERROR] [1775179288.932351133] [lifecycle_manager_navigation]: CRITICAL FAILURE: SERVER waypoint_follower IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[component_container_mt-9] [INFO] [1775179288.932407843] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[component_container_mt-9] [INFO] [1775179288.932423365] [lifecycle_manager_navigation]: [34m[1mResetting managed nodes...[0m[0m
+[component_container_mt-9] [INFO] [1775179288.932433446] [lifecycle_manager_navigation]: [34m[1mDeactivating velocity_smoother[0m[0m
+[component_container_mt-9] [WARN] [1775179288.933013608] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_mt-9] [WARN] [1775179288.933044363] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_mt-9] [ERROR] [1775179288.933058221] [velocity_smoother]: Unable to start transition 4 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_mt-9] [INFO] [1775179288.933545188] [waypoint_follower]: Cleaning up
+[component_container_mt-9] [ERROR] [1775179288.940053864] [lifecycle_manager_navigation]: Failed to change state for node: velocity_smoother
+[component_container_mt-9] [INFO] [1775179288.940145874] [lifecycle_manager_navigation]: [34m[1mDeactivating waypoint_follower[0m[0m
+[component_container_mt-9] [WARN] [1775179288.940542687] [rcl_lifecycle]: No transition matching 4 found for current state cleaningup
+[component_container_mt-9] [WARN] [1775179288.940572002] [rcl_lifecycle]: No transition matching 4 found for current state cleaningup
+[component_container_mt-9] [ERROR] [1775179288.940580323] [waypoint_follower]: Unable to start transition 4 from current state cleaningup: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_mt-9] [ERROR] [1775179288.941153636] [lifecycle_manager_navigation]: Failed to change state for node: waypoint_follower
+[component_container_mt-9] [INFO] [1775179288.941193385] [lifecycle_manager_navigation]: [34m[1mDeactivating bt_navigator[0m[0m
+[component_container_mt-9] [INFO] [1775179288.941472937] [bt_navigator]: Deactivating
+[component_container_mt-9] [INFO] [1775179288.941539920] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[component_container_mt-9] [INFO] [1775179288.956463247] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[component_container_mt-9] [INFO] [1775179288.956534680] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[component_container_mt-9] [INFO] [1775179288.956555482] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[component_container_mt-9] [INFO] [1775179288.956566075] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[component_container_mt-9] [INFO] [1775179288.956600383] [behavior_server]: Deactivating
+[component_container_mt-9] [INFO] [1775179288.956646404] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[component_container_mt-9] [INFO] [1775179288.967091527] [behavior_server]: Cleaning up
+[component_container_mt-9] [INFO] [1775179288.974346175] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[component_container_mt-9] [INFO] [1775179288.974425992] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[component_container_mt-9] [INFO] [1775179289.055691118] [lifecycle_manager_navigation]: [34m[1mDeactivating behavior_server[0m[0m
+[component_container_mt-9] [WARN] [1775179289.058644479] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_mt-9] [WARN] [1775179289.058677571] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_mt-9] [ERROR] [1775179289.058686884] [behavior_server]: Unable to start transition 4 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_mt-9] [ERROR] [1775179289.059171931] [lifecycle_manager_navigation]: Failed to change state for node: behavior_server
+[component_container_mt-9] [INFO] [1775179289.059244196] [lifecycle_manager_navigation]: [34m[1mDeactivating planner_server[0m[0m
+[component_container_mt-9] [INFO] [1775179289.059577514] [planner_server]: Deactivating
+[component_container_mt-9] [INFO] [1775179289.059645265] [global_costmap.global_costmap]: Deactivating
+[component_container_mt-9] [INFO] [1775179289.059689750] [global_costmap.global_costmap]: stvl_layer was deactivated.
+[component_container_mt-9] [INFO] [1775179289.101884964] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[component_container_mt-9] [INFO] [1775179289.101967309] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[component_container_mt-9] [INFO] [1775179289.215437886] [lifecycle_manager_navigation]: [34m[1mDeactivating smoother_server[0m[0m
+[component_container_mt-9] [INFO] [1775179289.217948253] [smoother_server]: Deactivating
+[component_container_mt-9] [INFO] [1775179289.218014436] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[component_container_mt-9] [INFO] [1775179289.331021376] [lifecycle_manager_navigation]: [34m[1mDeactivating controller_server[0m[0m
+[component_container_mt-9] [INFO] [1775179289.333431699] [controller_server]: Deactivating
+[component_container_mt-9] [INFO] [1775179289.333527646] [local_costmap.local_costmap]: Deactivating
+[component_container_mt-9] [INFO] [1775179289.333765689] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[fastlio_mapping-7] Rebuild thread terminated normally
+[livox_ros_driver2_node-2] [INFO] [1775179289.382003000] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [launch]: Caught exception in launch (see debug for traceback): Cannot shutdown a ROS adapter that is not running
+[component_container_mt-9] [INFO] [1775179289.447035475] [lifecycle_manager_navigation]: [34m[1mCleaning up velocity_smoother[0m[0m
+[component_container_mt-9] [WARN] [1775179289.449584246] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_mt-9] [WARN] [1775179289.449614969] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_mt-9] [ERROR] [1775179289.449624602] [velocity_smoother]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_mt-9] [INFO] [1775179289.449996773] [lifecycle_manager_navigation]: [34m[1mCleaning up waypoint_follower[0m[0m
+[component_container_mt-9] [WARN] [1775179289.450138037] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_mt-9] [WARN] [1775179289.450161015] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_mt-9] [ERROR] [1775179289.450169080] [waypoint_follower]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_mt-9] [INFO] [1775179289.450479228] [lifecycle_manager_navigation]: [34m[1mCleaning up bt_navigator[0m[0m
+[component_container_mt-9] [INFO] [1775179289.450765756] [bt_navigator]: Cleaning up
+[component_container_mt-9] [INFO] [1775179289.542365998] [bt_navigator]: Completed Cleaning up
+[component_container_mt-9] [INFO] [1775179289.543030362] [lifecycle_manager_navigation]: [34m[1mCleaning up behavior_server[0m[0m
+[component_container_mt-9] [WARN] [1775179289.543307866] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_mt-9] [WARN] [1775179289.543334237] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_mt-9] [ERROR] [1775179289.543343038] [behavior_server]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_mt-9] [INFO] [1775179289.544270823] [lifecycle_manager_navigation]: [34m[1mCleaning up planner_server[0m[0m
+[component_container_mt-9] [INFO] [1775179289.544585003] [planner_server]: Cleaning up
+[component_container_mt-9] [INFO] [1775179289.555427744] [global_costmap.global_costmap]: Cleaning up
+[component_container_mt-9] [INFO] [1775179289.566585753] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[component_container_mt-9] [INFO] [1775179289.566845591] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[component_container_mt-9] [INFO] [1775179289.575224403] [lifecycle_manager_navigation]: [34m[1mCleaning up smoother_server[0m[0m
+[component_container_mt-9] [INFO] [1775179289.575471599] [smoother_server]: Cleaning up
+[component_container_mt-9] [INFO] [1775179289.585308113] [lifecycle_manager_navigation]: [34m[1mCleaning up controller_server[0m[0m
+[component_container_mt-9] [INFO] [1775179289.585610355] [controller_server]: Cleaning up
+[livox_ros_driver2_node-2] Livox Lidar SDK Deinit completely!
+[livox_ros_driver2_node-2] lddc destory!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[livox_ros_driver2_node-2] lds destory!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[INFO] [livox_ros_driver2_node-2]: process has finished cleanly [pid 5282]
+[ERROR] [component_container_mt-9]: process has died [pid 5300, exit code -11, cmd '/opt/ros/humble/lib/rclcpp_components/component_container_mt --ros-args --log-level info --ros-args -r __node:=nav2_container --params-file /tmp/tmpayo9nk73 --params-file /tmp/launch_params__yyetk8v -r /tf:=tf -r /tf_static:=tf_static'].

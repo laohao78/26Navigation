@@ -7,3 +7,4 @@ pkill -9 -f pointcloud_to_laserscan
 pkill -9 -f robot_state_publisher
 pkill -9 -f ground_segmentation
 pkill -9 -f static_transform_publisher
+pkill -9 -f pointlio_mapping
