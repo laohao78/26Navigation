@@ -1,0 +1,1 @@
+ls /dev/ttyACM* /dev/ttyUSB* /dev/ttyShaobing 
