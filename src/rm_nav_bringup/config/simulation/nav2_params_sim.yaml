@@ -114,9 +114,9 @@ controller_server:
     FollowPath:
       plugin: "nav2_neupan_controller::NeuPANController"
       # $(find-pkg-share MY_ROS_PACKAGE)/params/model_5000.pth
-      dune_model_path: "/home/jetson/Desktop/shaobing/26Navigation/NeuPAN/example/my_omni/model_3500.pth"         
+      dune_model_path: "/home/rm123/Desktop/26Navigation/NeuPAN/example/my_omni/model/omni_robot_default/model_3500.pth"         
       # $(find-pkg-share MY_ROS_PACKAGE)/params/planner.yaml
-      neupan_config_path: "/home/jetson/Desktop/shaobing/26Navigation/NeuPAN/example/my_omni/omni/planner1.yaml"      
+      neupan_config_path: "/home/rm123/Desktop/26Navigation/NeuPAN/example/my_omni/omni/planner.yaml"      
       max_linear_velocity: 1.5
       max_angular_velocity: 2.0
       robot_type: "omni"  # "diff" or "omni" or "acker"

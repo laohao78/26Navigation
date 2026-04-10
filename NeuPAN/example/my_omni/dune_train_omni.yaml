@@ -3,6 +3,7 @@ robot:
   length: 0.32
   width: 0.31
 
+
 train:
   direct_train: true
   data_size: 100000
@@ -14,3 +15,8 @@ train:
   lr: 5e-5
   lr_decay: 0.5
   decay_freq: 1500
+
+
+
+
+

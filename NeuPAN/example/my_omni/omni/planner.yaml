@@ -33,7 +33,7 @@ pan:
   nrmp_max_num: 10
   dune_checkpoint: None
   iter_threshold: 0.1
-  dune_checkpoint: '/home/jetson/Desktop/shaobing/26Navigation/NeuPAN/example/my_omni/model_3500.pth'
+  dune_checkpoint: '/home/rm123/Desktop/26Navigation/NeuPAN/example/my_omni/model/omni_robot_default/model_3500.pth'
 
 
 # adjust parameters
